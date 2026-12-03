@@ -13,7 +13,7 @@ RUN apt-get update \
     unzip \
   && rm -rf /var/lib/apt/lists/*
 
-RUN npm install -g openclaw@2026.9.5
+RUN npm install -g openclaw@2026.10.34
 RUN npm install -g clawhub@latest
 
 WORKDIR /app
